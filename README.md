@@ -1,5 +1,5 @@
 # EX No.4.2. CUT SECTION OF SOLIDS
-## DATE:
+## DATE:6-12-2026
 
 ## AIM: 
 To create the solid model from given drawing and section the solid model
@@ -11,37 +11,45 @@ To create the solid model from given drawing and section the solid model
 4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
 
 ## PROCEDURE:
-1.	Open new file and then select sketch icon.
-2.	Select the plane for sketching. 
-3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch
 
-![image](https://user-images.githubusercontent.com/113594316/198826239-a3d6ffd5-d409-46b0-ba88-3312e89e9834.png)
+1.Start a New Part and Sketch:Open your CAD software and click File in the top menu bar, then select New and choose Part. Click on the Sketch tab in the top ribbon, click the Sketch icon, and select the Front Plane.
 
-4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
+<img width="1021" height="608" alt="Screenshot 2026-11-30 185134" src="https://github.com/user-attachments/assets/c80f426b-8fed-4b63-8184-4bc2ec33aa08" />
 
-![image](https://user-images.githubusercontent.com/113594316/198826244-f377f387-16af-4f89-a57d-1808083ce178.png)
 
-5.	Use inspect feature to measure the dimensions of sketch.
+2.Draw the Centerline:Click the small arrow next to the Line tool in the Sketch ribbon and select Centerline. Click on the origin point, move the cursor vertically upward, and click again to place a vertical construction line that will act as your axis of revolution.
 
-![image](https://user-images.githubusercontent.com/113594316/198826250-0e2f4985-18d7-4a07-8b1e-9c9fab11ea41.png)
+3.Draw the Base and Stem Profile:Select the standard Line tool from the Sketch ribbon. Starting at the origin, draw a horizontal line to the left. From the left endpoint, draw a vertical line straight up. Then, draw an angled line sloping upward and to the right toward the centerline, stopping short of it. From that point, draw a vertical line straight up to form the outer wall of the stem.
 
-6.	After finishing the sketch use finish sketch option to finalize the sketch.
+4.Select the 3-Point Arc tool from the Sketch ribbon. Click the top endpoint of the vertical stem line, move up and to the left to place the second endpoint for the rim, and click a third time to curve the arc outward to the left.
 
-![image](https://user-images.githubusercontent.com/113594316/198826257-ccfcfd0c-040a-459e-bb9f-93c375f9177f.png)
+<img width="862" height="273" alt="Screenshot 2026-12-06 163100" src="https://github.com/user-attachments/assets/d9461f63-004c-4644-a871-a4abf7973864" />
 
-7.Use extrude option to convert 3D model from sketch
 
-![image](https://user-images.githubusercontent.com/113594316/198826270-d55912b8-0a02-4b36-acb2-02e9b4b328fd.png)
+5.Draw the Rim and Inner Bowl Wall:Select the Line tool and draw a short horizontal line to the right from the top endpoint of the outer arc to create the top thickness of the rim. Next, select the 3-Point Arc tool again, click the inner endpoint of the rim line, and click down near the top of the stem to create the inner wall of the bowl.
 
- 8.Use revolve option to convert 2D to 3D.
- 
- ![image](https://user-images.githubusercontent.com/113594316/198826282-7a4844a8-0cb2-4573-8940-9a60356b7d04.png)
+6.Close the Sketch Profile:Select the Line tool. Draw a vertical line straight down from the bottom of the inner bowl arc, parallel to the outer stem wall, and connect it back to the starting origin point to form a completely closed loop.
+
+<img width="851" height="630" alt="Screenshot 2026-12-06 125759" src="https://github.com/user-attachments/assets/9c0ef04b-d44a-49ff-9ea7-543b7ea275b6" />
+
+
+7.Apply Linear Dimensions:Click the Smart Dimension tool in the Sketch ribbon. Click the lines and endpoints shown in the blueprint and enter the exact values:Overall Height: 3.520 (from bottom base line to top rim)Base Width: 1.366 (from outer left edge to inner stem wall)Base Vertical Edge: 0.148 (outer left vertical thickness)Stem Wall Thickness: 0.123 (distance between inner and outer vertical stem lines)Stem Height: 1.501 (from bottom base line to where the bowl curve begins)Bowl Height: 1.986 (from the top of the stem to the center mark of the upper arc)Rim Thickness: 0.148 (horizontal width at the top lip)Rim Offset: 0.721 (horizontal distance from the outer rim edge to the inner axis reference)
+
+8.Apply Arc Radius Dimensions:With the Smart Dimension tool still active, click the inner bowl arc and enter a radius of 2.113. Click the outer bowl arc and enter a radius of 2.261. Ensure all sketch lines turn black, indicating the profile is fully defined.
+
+9.Click the Exit Sketch button in the top-left corner of the ribbon. Switch to the Features tab in the top ribbon and click Revolved Boss/Base. 
+
+10.The choose from design and mark the dimensions.
+
+<img width="263" height="538" alt="Screenshot 2026-12-06 161046" src="https://github.com/user-attachments/assets/5f2dac54-9aea-49e9-8689-0c5737e15e45" />
+
 
 ## INPUT:
+<img width="982" height="687" alt="Screenshot 2026-12-06 162722" src="https://github.com/user-attachments/assets/fab19a23-449f-4c19-9d89-cffc422ee298" />
 
-![image](https://user-images.githubusercontent.com/113594316/199409656-c021c100-857a-4ae4-9752-9ae59465c9c2.png)
 
 ## OUTPUT:
+<img width="982" height="687" alt="Screenshot 2026-12-06 162722" src="https://github.com/user-attachments/assets/c4bcd21d-ee12-4a57-a4ed-d5fae5dcadf1" />
 
 
 ## RESULT:
